@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Facility Booking - The XD School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏟️ Sports Facility Booking</h1>
+            <p>Book your weekend sports activities at The XD School</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Booking System Section -->
+        <section id="booking" class="section">
+            <div class="container">
+                <h2>📋 Book Your Facility</h2>
+                <p>Choose your preferred facility and time slot for weekend activities</p>
+                
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="facility">Select Facility:</label>
+                        <select id="facility" name="facility" required>
+                            <option value="">Choose a facility...</option>
+                            <option value="swimming">Swimming Pool x1 - $80/day</option>
+                            <option value="football">Football Fields x2 - $120/day</option>
+                            <option value="tennis">Tennis Court x3 + Slazenger Tennis Balls (pack of 3) - $150/day</option>
+                            <option value="volleyball">Volleyball Court x3 - $90/day</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Select Date:</label>
+                        <input type="date" id="date" name="date" required>
+                        <small>Only weekends (Saturday/Sunday) available</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">Select Time:</label>
+                        <select id="time" name="time" required>
+                            <option value="">Choose time...</option>
+                            <option value="08:00">8:00 AM</option>
+                            <option value="09:00">9:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                        </select>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="cost-summary">
+                        <h3>💰 Cost Summary</h3>
+                        <div id="costBreakdown">
+                            <p>Select a facility to see pricing</p>
+                        </div>
+                        <div class="total-cost">
+                            <strong>Total Cost: <span id="totalCost">$0</span></strong>
+                            <small>(Includes 25% competitive discount)</small>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Book Now</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Poster Section -->
+        <section id="poster" class="section">
+            <div class="container">
+                <h2>📢 Promotional Poster</h2>
+                <p>Share this poster on social media to spread the word!</p>
+                
+                <div class="poster-container">
+                    <div class="poster">
+                        <div class="poster-image">
+                            <div class="poster-content">
+                                <div class="poster-logo">🏟️</div>
+                                <h1 class="poster-title">Weekend Sports Facility Booking</h1>
+                                <p class="poster-subtitle">Supporting Student Education</p>
+                                
+                                <div class="poster-price-highlight">
+                                    Starting from $80/day
+                                </div>
+                                
+                                <div class="poster-facilities">
+                                    <div class="poster-facility">
+                                        <div class="poster-facility-icon">🏊‍♂️</div>
+                                        <div class="poster-facility-name">Swimming Pool</div>
+                                        <div class="poster-facility-price">$80/day</div>
+                                    </div>
+                                    <div class="poster-facility">
+                                        <div class="poster-facility-icon">⚽</div>
+                                        <div class="poster-facility-name">Football Fields</div>
+                                        <div class="poster-facility-price">$120/day</div>
+                                    </div>
+                                    <div class="poster-facility">
+                                        <div class="poster-facility-icon">🎾</div>
+                                        <div class="poster-facility-name">Tennis Courts</div>
+                                        <div class="poster-facility-price">$150/day</div>
+                                    </div>
+                                    <div class="poster-facility">
+                                        <div class="poster-facility-icon">🏐</div>
+                                        <div class="poster-facility-name">Volleyball Courts</div>
+                                        <div class="poster-facility-price">$90/day</div>
+                                    </div>
+                                </div>
+                                
+                                <div class="poster-cta">📞 Book Now!</div>
+                                <div class="poster-contact">
+                                    Weekend bookings only (Saturday/Sunday)<br>
+                                    8:00 AM - 12:00 PM
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-share">
+                        <button class="btn-share facebook">Share on Facebook</button>
+                        <button class="btn-share whatsapp">Share on WhatsApp</button>
+                        <button class="btn-share instagram">Share on Instagram</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Social Media Plan Section -->
+        <section id="social-media" class="section">
+            <div class="container">
+                <h2>📱 Social Media Plan</h2>
+                <p>Strategic promotional strategies to reach our target audience</p>
+
+                <div class="strategy-grid">
+                    <div class="strategy-card">
+                        <h3>🎯 Facebook Boosted Post</h3>
+                        <p>Boost our facility poster with targeted ads to local sports communities and schools. Budget: $50/weekend</p>
+                        <div class="sample-caption">
+                            <strong>Sample Caption:</strong>
+                            <p>"🏟️ Looking for weekend activities? Book our premium sports facilities at The XD School! Perfect for swimming, football, tennis, and volleyball. Limited weekend slots available! #SupportEducation #BookOurCourt #MakeADifference #WeekendSports #LocalCommunity"</p>
+                        </div>
+                    </div>
+
+                    <div class="strategy-card">
+                        <h3>📱 WhatsApp Community Sharing</h3>
+                        <p>Share booking information and poster in local WhatsApp groups, parent groups, and sports clubs</p>
+                        <div class="sample-caption">
+                            <strong>Sample Message:</strong>
+                            <p>"Hi everyone! 🏟️ The XD School is offering weekend sports facility bookings. Great rates for swimming, football, tennis & volleyball. Perfect for family activities! Contact us for bookings. #CommunitySports"</p>
+                        </div>
+                    </div>
+
+                    <div class="strategy-card">
+                        <h3>📸 Instagram Reels & Stories</h3>
+                        <p>Create behind-the-scenes content showing facility preparation, maintenance, and happy customers</p>
+                        <div class="sample-caption">
+                            <strong>Sample Caption:</strong>
+                            <p>"Behind the scenes at The XD School! 🏟️ Our team preparing the facilities for weekend bookings. See our swimming pool, football fields, tennis courts & volleyball courts in action! #BehindTheScenes #SportsFacility #WeekendVibes #LocalBusiness"</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="posting-schedule">
+                    <h3>📅 Optimal Posting Schedule</h3>
+                    <ul>
+                        <li><strong>Friday Evening (6-8 PM):</strong> Main promotional posts with poster</li>
+                        <li><strong>Saturday Morning (9-10 AM):</strong> Reminder posts for same-day bookings</li>
+                        <li><strong>Sunday Evening (5-7 PM):</strong> Weekend recap and next week preview</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Strategy Section -->
+        <section id="pricing" class="section">
+            <div class="container">
+                <h2>💰 Pricing Strategy</h2>
+                <p>Competitive pricing to help reach our USD 1,000/month goal</p>
+
+                <div class="pricing-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Facility</th>
+                                <th>Market Rate</th>
+                                <th>Our Price</th>
+                                <th>Discount</th>
+                                <th>Monthly Revenue (8 weekends)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Swimming Pool x1</td>
+                                <td>$100/day</td>
+                                <td>$80/day</td>
+                                <td>20%</td>
+                                <td>$640</td>
+                            </tr>
+                            <tr>
+                                <td>Football Fields x2</td>
+                                <td>$150/day</td>
+                                <td>$120/day</td>
+                                <td>20%</td>
+                                <td>$960</td>
+                            </tr>
+                            <tr>
+                                <td>Tennis Court x3 + Balls</td>
+                                <td>$200/day</td>
+                                <td>$150/day</td>
+                                <td>25%</td>
+                                <td>$1,200</td>
+                            </tr>
+                            <tr>
+                                <td>Volleyball Court x3</td>
+                                <td>$120/day</td>
+                                <td>$90/day</td>
+                                <td>25%</td>
+                                <td>$720</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="financial-summary">
+                    <h3>📊 Financial Projections</h3>
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <h4>Monthly Revenue Target</h4>
+                            <p class="amount">$1,000</p>
+                        </div>
+                        <div class="summary-item">
+                            <h4>Maintenance Cost</h4>
+                            <p class="amount">$100/day</p>
+                            <small>($3,000/month)</small>
+                        </div>
+                        <div class="summary-item">
+                            <h4>Break-even Bookings</h4>
+                            <p class="amount">~12 bookings/weekend</p>
+                            <small>(Average $83 per booking)</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 The XD School Sports Facilities. Contact: helpinghands@thexdschool.com</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
